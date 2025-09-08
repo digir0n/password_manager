@@ -1,0 +1,12 @@
+[package]
+name = "password_manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aes-gcm = "0.10.1"
+rand_core = { version = "0.6.3", features = ["getrandom"] }
+base64 = "0.21.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+argon2 = "0.5.3"
